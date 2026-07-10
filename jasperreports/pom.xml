@@ -17,7 +17,7 @@
   <url>https://struts.apache.org/getting-started/jasper-reports-tutorial</url>
   <properties>
     <jasperreports6.version>6.21.4</jasperreports6.version>
-    <jasperreports.version>${jasperreports6.version}</jasperreports.version>
+    <jasperreports.version>7.0.7</jasperreports.version>
     <jetty-plugin.version>12.1.3</jetty-plugin.version>
   </properties>
 
